@@ -29,4 +29,5 @@ This line starts with: /*LoggingSystem to be removed from production code*/ just
 10) Create and view the diagram of logged events
 
 Diagram resulted from this code explorer:
+
 ![Diagram created with Code Explorer showing the overload of some functions on normal use of  Code Explorer execution.](https://plus.google.com/u/0/112870628771068519260/posts/i7vUEtqtpkP?pid=6153502989941883826&oid=112870628771068519260)
